@@ -21,7 +21,7 @@ The project is organized into Jupyter Notebooks categorized by their role in the
 ## 📊 Dataset Access
 Due to the sensitive and specialized nature of the Industrial Control System (ICS) and HIL data utilized in this research, the dataset is not publicly hosted in this repository. 
 
-**To request access to the data for academic or collaborative purposes, please contact the repository owner directly via email.** *(Insert your email address here)*
+**To request access to the data for academic or collaborative purposes, please contact the repository owner directly via email.** *anirudhvikal2005@gmail.com*
 
 ## 🚀 Getting Started
 
